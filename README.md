@@ -84,6 +84,11 @@ Code with examples is provided named exampleCode_loop.ts
 [Read about functions](04-functions.md)
 Code with examples is provided named example_functions.ts
 
+## Objects and inheritance
+
+[Read about objects and inheritance](05-objects_classes.md)
+Code with examples is provided named objects_example.ts
+
 # **References**
 
 - **Dr. Derek Austin, A Brief History of TypeScript: From Origin to Modern Adoption** [link](https://medium.com/totally-typescript/a-brief-history-of-typescript-from-origin-to-modern-adoption-791368ec4b91)
